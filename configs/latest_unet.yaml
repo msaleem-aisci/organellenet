@@ -1,9 +1,3 @@
-# ============================================================================
-# Latest UNet — 14 classes (incl. Vimentin), jitter=48, Dice-based early stopping
-# ============================================================================
-# Corresponds to the original latest_baseline.py
-# Key differences from base: 14 classes, stride-1 first layer, grad accumulation,
-# Dice-based scheduling/early-stopping, crop234 exclusion
 inherits: base.yaml
 
 experiment_name: latest--unet--30cls--jitter48--dice--dim64
@@ -12,7 +6,7 @@ data:
   patch_dim: 64
   max_jitter: 48
   seed: 42
-  num_classes: 30          # Background (0) + 29 atomic semantic classes (1..29)
+  num_classes: 30
   target_classes:
     - pm
     - mito_mem
