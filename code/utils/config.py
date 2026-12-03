@@ -120,7 +120,7 @@ class ModelConfig:
     out_channels: int = 30
     scale_conditioned: bool = False
     channels: List[int] = field(default_factory=lambda: [64, 128, 256, 512, 1024])
-    strides: List[int] = field(default_factory=lambda: [2, 2, 2, 2])
+    strides: List[int] = field(default_factory=lambda: [1, 2, 2, 2])
     kernel_size: int = 3
     up_kernel_size: int = 3
     num_res_units: int = 2
