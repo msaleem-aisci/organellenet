@@ -49,7 +49,7 @@ data:
 
 model:
   out_channels: 30
-  strides: [2, 2, 2, 2]
+  strides: [1, 2, 2, 2]
 
 training:
   batch_size: 4
