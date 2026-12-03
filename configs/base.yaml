@@ -11,7 +11,7 @@ paths:
   data_dir: /kaggle/working/data
 
 data:
-  patch_dim: 128
+  patch_dim: 64
   max_jitter: 48
   seed: 42
   num_classes: 30          # Background (0) + 29 atomic semantic classes (1..29)
@@ -45,9 +45,9 @@ data:
     - mt_in
     - perox_mem
     - perox_lum
-  train_json: train_anchore.json
-  val_json: val_anchore.json
-  test_json: test_anchore.json
+  train_json: train_anchore_64.json
+  val_json: val_anchore_64.json
+  test_json: test_anchore_64.json
 
 model:
   spatial_dims: 3
