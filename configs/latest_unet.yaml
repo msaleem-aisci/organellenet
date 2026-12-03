@@ -40,7 +40,7 @@ data:
     - echrom
     - nucpl
     - mt_out
-    - mt_in
+    - mt_inxcx
     - perox_mem
     - perox_lum
   train_json: train_anchors_64.json
