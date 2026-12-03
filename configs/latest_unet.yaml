@@ -43,9 +43,9 @@ data:
     - mt_in
     - perox_mem
     - perox_lum
-  train_json: train_anchore_64.json
-  val_json: val_anchore_64.json
-  test_json: test_anchore_64.json
+  train_json: train_anchors_64.json
+  val_json: val_anchors_64.json
+  test_json: test_anchors_64.json
 
 model:
   out_channels: 30
