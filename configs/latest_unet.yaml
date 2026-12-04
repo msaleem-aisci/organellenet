@@ -46,8 +46,8 @@ model:
   strides: [2, 2, 2, 2]
 
 training:
-  batch_size: 4
-  accumulation_steps: 2
+  batch_size: 8
+  accumulation_steps: 1
   early_stop_patience: 15
   early_stop_metric: val_dice
   scheduler_mode: max
