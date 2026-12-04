@@ -147,7 +147,8 @@ class PatchDataset(Dataset):
         e_center = np.array(patch["e_center"], dtype=float)
         e_shape = np.array(patch["patch_shape"], dtype=float)
         
-        
+       
+        e_shape = np.round(e_shape).astype(int)
 
         # 2. Fetch Cached Zarr Handles
         em_zarr, label_zarr = self._get_zarr_handles(dataset, crop_id, em_lvl, lbl_lvl)
